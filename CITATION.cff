@@ -14,6 +14,11 @@ date-released: "2026-11-20"
 license: CC-BY-4.0
 repository-code: "https://github.com/sasateguh/mutawwif-bench"
 url: "https://huggingface.co/datasets/sasateguh/mutawwif-bench"
+doi: "10.5281/zenodo.24389367"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24389366"
+    description: "Concept DOI (all versions)"
 keywords:
   - benchmark
   - ai-safety
